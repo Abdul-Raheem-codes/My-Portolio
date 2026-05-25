@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet">
+  <rect width="600" height="400" rx="40" fill="#020617"/>
+  <rect x="20" y="20" width="560" height="360" rx="30" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <path d="M120 260 C 160 180, 240 180, 280 260" fill="none" stroke="#60a5fa" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="120" cy="260" r="18" fill="#dbeafe"/>
+  <circle cx="280" cy="260" r="18" fill="#dbeafe"/>
+  <path d="M280 260 C 320 340, 400 340, 440 260" fill="none" stroke="#a78bfa" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="440" cy="260" r="18" fill="#dbeafe"/>
+  <rect x="120" y="100" width="360" height="26" rx="13" fill="#475569"/>
+  <text x="50%" y="360" text-anchor="middle" fill="#c7d2fe" font-size="32" font-family="system-ui, sans-serif">Routing App</text>
+</svg>
